@@ -1,0 +1,31 @@
+{
+  "slug": "yuan",
+  "title": "愿",
+  "artist": "金石竹青",
+  "composer": "王以柚",
+  "lyricist": "王以柚",
+  "originalArtist": "毛不易",
+  "versionNote": "翻唱版本",
+  "versionBy": "演唱：金石竹青",
+  "tools": [
+    "SUNO"
+  ],
+  "album": null,
+  "tags": [
+    "翻唱"
+  ],
+  "date": "2026-11-29",
+  "duration": 272.448,
+  "cover": "yuan.jpg",
+  "audio": {
+    "src": "audio/yuan.mp3",
+    "mime": "audio/mpeg",
+    "master": null
+  },
+  "lyrics": "yuan.lrc",
+  "instrumental": false,
+  "demo": false,
+  "about": "《愿》翻唱：王以柚词曲，毛不易原唱。金石竹青演唱，木吉他泛音与大提琴铺陈的温暖抒情版。",
+  "credits": [],
+  "accent": "#676a1b"
+}

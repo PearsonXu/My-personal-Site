@@ -1,0 +1,32 @@
+{
+  "slug": "ai-yu-tong-de-bian-yuan",
+  "title": "爱与痛的边缘",
+  "artist": "金石竹青",
+  "composer": "黄卓颖",
+  "lyricist": "潘源良",
+  "originalArtist": "王菲",
+  "versionNote": "翻唱版本",
+  "versionBy": "演唱：金石竹青",
+  "tools": [
+    "SUNO"
+  ],
+  "album": null,
+  "tags": [
+    "翻唱",
+    "粤语"
+  ],
+  "date": "2026-11-29",
+  "duration": 262.824,
+  "cover": "ai-yu-tong-de-bian-yuan.jpg",
+  "audio": {
+    "src": "audio/ai-yu-tong-de-bian-yuan.mp3",
+    "mime": "audio/mpeg",
+    "master": null
+  },
+  "lyrics": "ai-yu-tong-de-bian-yuan.lrc",
+  "instrumental": false,
+  "demo": false,
+  "about": "《爱与痛的边缘》粤语翻唱：潘源良词、黄卓颖曲，王菲原唱（1994《讨好自己》）。金石竹青演唱，钢琴与低音单簧管收尾的抒情版。",
+  "credits": [],
+  "accent": null
+}
