@@ -1,0 +1,33 @@
+{
+  "slug": "last-dance",
+  "title": "Last Dance",
+  "artist": "金石竹青",
+  "composer": "伍佰",
+  "lyricist": "伍佰",
+  "originalArtist": "伍佰",
+  "versionNote": "翻唱版本",
+  "versionBy": "演唱：金石竹青",
+  "tools": [
+    "SUNO"
+  ],
+  "album": null,
+  "tags": [
+    "翻唱"
+  ],
+  "date": "2026-12-05",
+  "duration": 259.944,
+  "cover": "last-dance.jpg",
+  "audio": {
+    "src": "audio/last-dance.mp3",
+    "mime": "audio/mpeg",
+    "master": null
+  },
+  "lyrics": "last-dance.lrc",
+  "instrumental": false,
+  "demo": false,
+  "about": "《Last Dance》翻唱：伍佰词曲并原唱，伍佰 & China Blue 编曲。金石竹青演唱，Rhodes 电钢与无品贝斯的复古 soul-pop 版，像深夜舞池慢慢散场。",
+  "credits": [
+    "编曲：伍佰 & China Blue"
+  ],
+  "accent": "#3b7287"
+}

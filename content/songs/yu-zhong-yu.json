@@ -1,0 +1,31 @@
+{
+  "slug": "yu-zhong-yu",
+  "title": "雨中雨",
+  "artist": "金石竹青",
+  "composer": "门尼（黄启越）",
+  "lyricist": "门尼（黄启越）",
+  "originalArtist": "门尼MONEY",
+  "versionNote": "翻唱版本",
+  "versionBy": "演唱：金石竹青",
+  "tools": [
+    "SUNO"
+  ],
+  "album": null,
+  "tags": [
+    "翻唱"
+  ],
+  "date": "2026-12-05",
+  "duration": 196.464,
+  "cover": "yu-zhong-yu.jpg",
+  "audio": {
+    "src": "audio/yu-zhong-yu.mp3",
+    "mime": "audio/mpeg",
+    "master": null
+  },
+  "lyrics": "yu-zhong-yu.lrc",
+  "instrumental": false,
+  "demo": false,
+  "about": "《雨中雨》翻唱：门尼（MONEY）词曲并原唱，出自江苏卫视《音乐缘计划3》。金石竹青演唱，毡钢琴与马林巴勾勒机场夜色，雨不停，等待也不停。",
+  "credits": [],
+  "accent": "#2b67ab"
+}
