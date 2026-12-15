@@ -1,0 +1,34 @@
+{
+  "slug": "yue-liang-zhao-shan-chuan",
+  "title": "月亮照山川",
+  "artist": "金石竹青",
+  "composer": "苏二墨",
+  "lyricist": "余有所悸、战十七",
+  "originalArtist": "窝窝",
+  "versionNote": "翻唱版本",
+  "versionBy": "演唱：金石竹青",
+  "tools": [
+    "SUNO"
+  ],
+  "album": null,
+  "tags": [
+    "翻唱"
+  ],
+  "date": "2026-12-15",
+  "duration": 228.864,
+  "cover": "yue-liang-zhao-shan-chuan.jpg",
+  "audio": {
+    "src": "audio/yue-liang-zhao-shan-chuan.mp3",
+    "mime": "audio/mpeg",
+    "master": null
+  },
+  "lyrics": "yue-liang-zhao-shan-chuan.lrc",
+  "instrumental": false,
+  "demo": false,
+  "about": "《月亮照山川》翻唱：余有所悸、战十七作词，苏二墨作曲并制作，火木编曲，窝窝原唱（2025年3月31日以同名EP发行）。金石竹青演唱。",
+  "credits": [
+    "编曲：火木",
+    "制作人：苏二墨"
+  ],
+  "accent": "#387644"
+}

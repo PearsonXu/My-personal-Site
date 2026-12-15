@@ -1,0 +1,33 @@
+{
+  "slug": "ru-guo-sheng-yin-bu-ji-de-2",
+  "title": "如果声音不记得",
+  "artist": "金石竹青",
+  "composer": "inDy",
+  "lyricist": "唐恬、落落",
+  "originalArtist": "吴青峰",
+  "versionNote": "翻唱版本",
+  "versionBy": "演唱：金石竹青",
+  "tools": [
+    "SUNO"
+  ],
+  "album": null,
+  "tags": [
+    "翻唱"
+  ],
+  "date": "2026-12-15",
+  "duration": 302.88,
+  "cover": "ru-guo-sheng-yin-bu-ji-de-2.jpg",
+  "audio": {
+    "src": "audio/ru-guo-sheng-yin-bu-ji-de-2.mp3",
+    "mime": "audio/mpeg",
+    "master": null
+  },
+  "lyrics": "ru-guo-sheng-yin-bu-ji-de-2.lrc",
+  "instrumental": false,
+  "demo": false,
+  "about": "《如果声音不记得》翻唱：郭敬明、落落作词，inDy作曲编曲，吴青峰原唱，电影《如果声音不记得》同名主题曲。金石竹青演唱，管弦流行抒情版。",
+  "credits": [
+    "编曲：inDy"
+  ],
+  "accent": "#4a723b"
+}

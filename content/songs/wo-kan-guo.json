@@ -1,0 +1,36 @@
+{
+  "slug": "wo-kan-guo",
+  "title": "我看过",
+  "artist": "金石竹青",
+  "composer": "谢佳旺、吴周烁、周星星",
+  "lyricist": "黄政彬、曾歆沂、周星星",
+  "originalArtist": "Zealot周星星",
+  "versionNote": "翻唱版本",
+  "versionBy": "演唱：金石竹青",
+  "tools": [
+    "SUNO"
+  ],
+  "album": null,
+  "tags": [
+    "翻唱"
+  ],
+  "date": "2026-12-15",
+  "duration": 182.448,
+  "cover": "wo-kan-guo.jpg",
+  "audio": {
+    "src": "audio/wo-kan-guo.mp3",
+    "mime": "audio/mpeg",
+    "master": null
+  },
+  "lyrics": "wo-kan-guo.lrc",
+  "instrumental": false,
+  "demo": false,
+  "about": "《我看过》翻唱：黄政彬、曾歆沂、周星星作词，谢佳旺、吴周烁、周星星作曲，Zealot周星星原唱并制作。金石竹青演唱。",
+  "credits": [
+    "编曲：吴周烁、佳旺",
+    "制作人：周星星",
+    "混音：蔡瑜",
+    "录音：李梦宇"
+  ],
+  "accent": null
+}
